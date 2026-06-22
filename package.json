@@ -1,0 +1,12 @@
+{
+  "name": "@divagator/workspace",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "build:divagator": "cd packages/divagator-mcp && npm run build",
+    "build:context": "cd packages/context-skill && npm run build"
+  }
+}
